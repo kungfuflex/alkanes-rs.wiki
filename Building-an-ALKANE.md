@@ -8,7 +8,7 @@ Building alkanes can be done with officially supported libraries using the Rust 
 
 Below is a minimal example of an ALKANE which does absolutely nothing. It will never mint a balance of itself and if you send it ALKANES, it will not give them back. Don't send your ALKANES to this!
 
-```
+```rs
 use alkanes_runtime::{runtime::AlkaneResponder};
 use metashrew_support::compat::{to_ptr, to_arraybuffer_layout};
 use alkanes_support::response::{CallResponse};
@@ -39,7 +39,7 @@ An ALKANE can freely issue an arbitrary amount of itself to the caller. A mint, 
 
 For the sake of completeness, let's describe an ALKANE which can be transacted with and will at least give us back the ALKANES we send when we call it.
 
-```
+```rs
 use alkanes_runtime::{runtime::AlkaneResponder};
 use metashrew_support::compat::{to_ptr, to_arraybuffer_layout};
 use alkanes_support::response::{CallResponse};
