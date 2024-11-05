@@ -126,7 +126,7 @@ LEB128 (Little Endian Base 128) is a variable-length encoding used to represent 
 
 [More information can be found on the Rune Specification](https://docs.ordinals.com/runes/specification.html#decoding-the-integer-sequence)
 
-# Protorunes indexer flow
+# Indexing
 
 An indexer for a protorunes subprotocol will, as a requirement, evaluate and index the runes Runestone structure first, before parsing the Protostones from the Protocol field of the Runestone. A subprotocol indexer will, at the very least, evaluate Protostones tagged with the subprotocol ID it is indexing. For ALKANES, this is 1. If a subprotocol is descendent of another subprotocol, it will index its parent subprotocols as well and can opt in to honoring protoburns from them. The different types of Protostones are evaluated according to the logic described below.
 
