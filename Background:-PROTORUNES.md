@@ -130,7 +130,7 @@ LEB128 (Little Endian Base 128) is a variable-length encoding used to represent 
 
 An indexer for a protorunes subprotocol will, as a requirement, evaluate and index the runes Runestone structure first, before parsing the Protostones from the Protocol field of the Runestone. A subprotocol indexer will, at the very least, evaluate Protostones tagged with the subprotocol ID it is indexing. For ALKANES, this is 1. If a subprotocol is descendent of another subprotocol, it will index its parent subprotocols as well and can opt in to honoring protoburns from them. The different types of Protostones are evaluated according to the logic described below.
 
-## protoburn
+## Indexing Protoburns
 
 A protoburn is used to burn runes onto a subprotocol, and is generally a one-way function. A subprotocol may allow a protoburn from a sibling subprotocol, if it decides that the indexer for the given subprotocol is sound and is willing to honor incoming assets. Alternatively, protorunes on different subprotocols or runes itself can be exchanged via the usual protocol features of runes and Bitcoin itself.
 
@@ -146,7 +146,7 @@ All edicts in a Runestone that target a protoburn are delegated to the pointer i
 
 NOTE: Behavior of Runestone with respect to the multicast output (referenced as `vout = outs.length`) is, of course, preserved, in that the indexer must honor edicts that point to this output the normal way, where the value is spread across the range of all outputs, NOT including the shadow vout range. There is no equivalent to the runes multicast output within the protorunes standard, with respect to the shadow vout range.
 
-## protomessage
+## Indexing Protomessages
 
 A protomessage is a protocol message that an indexer must interpret as an action on the subprotocol.
 
@@ -160,6 +160,8 @@ Generally, the refund_pointer SHOULD be expected to be spendable by the entity w
 
 Recursion of protomessages within a transaction is not permitted by the protorunes design. See the section on ordering for details.
 
-## protorunestone
+## Indexing Edicts
 
 Protostones can make use of the 0 tag to encode edicts. If edicts are present, only the edicts and the pointer within a Protostone have any effect. Balance changes marked by edicts are computed as deltas, as usual. If a pointer is present, unallocated protorunes follow the pointer. Otherwise, they are considered to be inputs to the following Protostone for that subprotocol.
+
+Edicts are processed after a message is evaluated, and the remaining balance sheet on the protostone follows the pointer.
