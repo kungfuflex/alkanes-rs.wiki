@@ -1,6 +1,12 @@
-The execution environment for an alkane has the following set of host functions, which can be imported by languages which support a WASM build target, including AssemblyScript, Rust, or C.
+The execution environment for an alkane has the following set of host functions, which can be imported by languages which support a WASM build target, including AssemblyScript, Rust, or C. It is not necessary to work with the host ABI as a developer working on an alkanes-based system, since the repositories for ALKANES abstract this away.
 
-## Exports
+For easier interoperability with AssemblyScript, memory containers for byte arrays within the ALKANES ABI are referenced by an i32 value representing the pointer value in the WASM memory region of the alkane, where the byte array begins its data segment. The value of the 4-byte memory region immediately preceding this pointer [(ptr - 4)..ptr] will contain a little endian representation of a uint32 value storing the length of the data segment of the byte array. Refer to the AssemblyScript memory layout documentation for more explanation, found below:
+
+[https://www.assemblyscript.org/runtime.html#memory-layout](https://www.assemblyscript.org/runtime.html#memory-layout)
+
+For a WASM program to be an alkane, it must export an `__execute` function that accepts no arguments and returns an i32 value representing a byte array. An alkane should import the list of host functions given in this page, and may choose to make use of their functionality to facilitate the desired application logic.
+
+## Exports 
 
 ### __execute(): i32
 
@@ -35,7 +41,7 @@ The `context` object does not have the requirements for space efficiency that we
 The elements of the u128[] array representing the context, shown below before flattening to a 1-D array:
 
 ```js
-[ self, caller, fuel_left, incoming_asset[] ]
+[ self, caller, shadow vout, number_of_incoming_assets, incoming_asset[] ]
 ```
 
 `self` `caller` and `incoming_asset` all have the AlkaneRuneId type and are thereby represented as a u128[2]
@@ -87,7 +93,7 @@ Writes the bytes of the binary encoding of the current transaction to the pointe
 
 It is possible to use the transaction payload enclosing the execution context to parse out the inscription envelope, for example.
 
-### __sequence(output: i32): i32
+### __sequence(output: i32): void
 
 Writes the big-endian encoding of the u128 representing the next available sequence number. If a new alkane were created in a subsequent step, it would have this sequence number as part of its AlkaneId.
 
@@ -98,6 +104,10 @@ Queries the balance held by the alkane whose 32 byte u128[2] AlkaneId is encoded
 The 16 bytes representing the u128 balance is written to `ptr`.
 
 
-### __fuel(ptr: i32): i32
+### __fuel(ptr: i32): void
 
 Queries the environment for available fuel as a u64. The u64 value is written to the 8 bytes following the pointer at `ptr`.
+
+### ___height(ptr: i32): void
+
+Queries the environment for the current block height as a u64. The u64 value is written to the 8 bytes following the pointer at `ptr`.
