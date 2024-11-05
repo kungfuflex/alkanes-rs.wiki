@@ -7,7 +7,7 @@ ALKANES are instantiated with a gzipped WASM file, which can be built in any lan
 
 ALKANES can execute up to a FUEL limit, but the costs associated with an ALKANES transaction are simply in terms of Bitcoin, on the order of transaction size, as is the case with any other Bitcoin transaction. This property of the metaprotocol we believe is paramount for a sustainable ecosystem of Bitcoin applications with greatest potential.
 
-## [2, 0]: A genesis ALKANE with incentives for block optimization
+# [2, 0]: A genesis ALKANE with incentives for block optimization
 
 The addressing system in ALKANES makes use of the identifier [2, n] where n increases by 1 for every new ALKANE created via the available opcodes for deployment.
 
@@ -24,7 +24,7 @@ On Bitcoin mainnet, {TBD} is instantiated with a supply equal to the cumulative 
 
 The design of {TBD} provides a mechanism by which a supply of the asset can be seeded to create a base asset for organic marketplace activity. Additionally, it provides a mechanism by which early adopters have an opportunity to participate and compete in the mempool for exposure. At some stage, mining pools will be sufficiently aware of the additional value capture available with a PoW, and include a transaction or otherwise reorder a block. As reordering for this purpose becomes mainstream, supplementary ALKANES can be deployed as additional layers to provide marketplace mechanics on Bitcoin settlement risk, restaking protocols of different forms, and other interesting mechanics which contributed to the growth of restaking protocols within classic DeFi.
 
-## The Next Chapter of Bitcoin
+# The Next Chapter of Bitcoin
 
 ALKANES was designed by a team dedicated to the growth of open protocols, the growth of Bitcoin, and the growth of open-source at large. We expect to see a rich and diverse ecosystem that takes full advantage of the flexibility of ALKANES structures, as well as the WASM runtime which powers an ALKANE smart contract. When we can fit a WASM runtime to provide programmability on Bitcoin, we activate the full suite of open-source software within what becomes a maximally powerful asset class within the cryptocurrency arena.
 
