@@ -1,4 +1,8 @@
+In this section we describe a specification for a family of metaprotocols derived from the runes metaprotocol, to enable different classes of token standards with limited compatibility for trade, but within their own metaprotocol rules can be customized in arbitrary ways within the constraints of the overarching acheme. 
+
 # ALKANES is a protorunes-compatible subprotocol
+
+If we accept the term "subprotocol" to refer to a metaprotocol that is derived from some parent metaprotocol, we can construct an understanding of protorunes.
 
 Protorunes are protocol assets that are indexed within a subprotocol of runes, which meet certain requirements. Protorunes by themselves inherit properties of runes, but exist via some interesting ways to process a Runestone message without breaking the runes metaprotocol.
 
