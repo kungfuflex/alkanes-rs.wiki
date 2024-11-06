@@ -24,7 +24,7 @@ There are few options available to metaprotocol architects as a means to append 
 
 The other method to append data to a transaction only requires one transaction, but you are limited to 80 bytes of space. An output can be created with the Bitcoin transaction whose Bitcoin script segment begins with an OP_RETURN opcode, and the amount of value associated with this transaction can simply be 0. The output is considered unspendable by the Bitcoin consensus model, but PUSHDATA instructions that follow the OP_RETURN opcode are included in the blockchain, and the byte segment can be interpreted in any manner that a metaprotocol architect prefers.
 
-# Smart Contracts on Metaprotocols
+# Programmability on Metaprotocols
 
 The metaprotocol we present with this project makes use of a combination of these methods of data storage on Bitcoin, and it achieves what we believe to be the holy grail of a purely Bitcoin-native metaprotocol: a smart contract system on Bitcoin, where not only smart contracts are built as WASM binaries, but the indexer that evaluates them is built to WASM as well, and thus its state is verifiably reproducible.
 
