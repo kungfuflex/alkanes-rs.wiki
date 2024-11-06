@@ -29,4 +29,4 @@ For other networks, it is important to consider rates of block production to tun
 
 Refer to the following resource to study the manner in which fuel is handled within ALKANES:
 
-[https://github.com/kungfuflex/alkanes-rs/tree/main/src/vm/fuel.rs](
+[https://github.com/kungfuflex/alkanes-rs/tree/main/src/vm/fuel.rs](https://github.com/kungfuflex/alkanes-rs/tree/main/src/vm/fuel.rs)
