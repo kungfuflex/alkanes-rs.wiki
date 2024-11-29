@@ -13,16 +13,16 @@ The addressing system in ALKANES makes use of the identifier [2, n] where n incr
 
 The ALKANES metaprotocol is instantiated with the creation of ALKANE at [2, 0], after which the ALKANES indexer begins to evaluate blocks for protocol messages.
 
-This ALKANE is titled {TBD} and is designed to have the following properties:
+This ALKANE is titled DIESEL and is designed to have the following properties:
 
-{TBD} can be minted once per block by the first transaction evaluated to issue the mint opcode to the {TBD} contract (77)
-A mint of {TBD} is always in the quantity of the block reward for a given Bitcoin block. It is intended that {TBD} is minted in parity with new sats, and inherits the intrinsic economic model of Bitcoin itself as new blocks are added.
-On Bitcoin mainnet, {TBD} is instantiated with a supply equal to the cumulative block rewards since block 840000, the genesis block of the runes metaprotocol and the most recent halving as of this writing.
-{TBD} is NOT upgradeable – It’s rules are definite with the genesis of ALKANES itself
-{TBD} is built purely as an ALKANE, with no protocol extensions necessary to enable its function. We achieve extensibility of the asset via the featureset of ALKANES itself.
-{TBD} is NOT needed to interact with the ALKANES protocol. We strictly use the Bitcoin model for fees, and the economics of compute have no additional costs or beneficiaries other than the cost of the Bitcoin transaction size.
+DIESEL can be minted once per block by the first transaction evaluated to issue the mint opcode to the DIESEL contract (77)
+A mint of DIESEL is always in the quantity of the block reward for a given Bitcoin block. It is intended that DIESEL is minted in parity with new sats, and inherits the intrinsic economic model of Bitcoin itself as new blocks are added.
+On Bitcoin mainnet, DIESEL is instantiated with a supply equal to the cumulative block rewards since block 840000, the genesis block of the runes metaprotocol and the most recent halving as of this writing.
+DIESEL is NOT upgradeable – It’s rules are definite with the genesis of ALKANES itself
+DIESEL is built purely as an ALKANE, with no protocol extensions necessary to enable its function. We achieve extensibility of the asset via the featureset of ALKANES itself.
+DIESEL is NOT needed to interact with the ALKANES protocol. We strictly use the Bitcoin model for fees, and the economics of compute have no additional costs or beneficiaries other than the cost of the Bitcoin transaction size.
 
-The design of {TBD} provides a mechanism by which a supply of the asset can be seeded to create a base asset for organic marketplace activity. Additionally, it provides a mechanism by which early adopters have an opportunity to participate and compete in the mempool for exposure. At some stage, mining pools will be sufficiently aware of the additional value capture available with a PoW, and include a transaction or otherwise reorder a block. As reordering for this purpose becomes mainstream, supplementary ALKANES can be deployed as additional layers to provide marketplace mechanics on Bitcoin settlement risk, restaking protocols of different forms, and other interesting mechanics which contributed to the growth of restaking protocols within classic DeFi.
+The design of DIESEL provides a mechanism by which a supply of the asset can be seeded to create a base asset for organic marketplace activity. Additionally, it provides a mechanism by which early adopters have an opportunity to participate and compete in the mempool for exposure. At some stage, mining pools will be sufficiently aware of the additional value capture available with a PoW, and include a transaction or otherwise reorder a block. As reordering for this purpose becomes mainstream, supplementary ALKANES can be deployed as additional layers to provide marketplace mechanics on Bitcoin settlement risk, restaking protocols of different forms, and other interesting mechanics which contributed to the growth of restaking protocols within classic DeFi.
 
 # The Next Chapter of Bitcoin
 
